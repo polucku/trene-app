@@ -1,7 +1,7 @@
 // Service worker aplikacji (krok 1, D11): aplikacja działa bez sieci.
 // Wersja = skrót zbudowanego index.html (wstawia build.py). Nowa wersja instaluje się w tle i wchodzi
 // dopiero przy następnym otwarciu aplikacji (po zamknięciu wszystkich jej okien): bez skipWaiting, bez przeładowania.
-const VERSION = "cb6af09b9c1b";
+const VERSION = "17a82657a13f";
 const APP_CACHE = "trene-app-" + VERSION, FONT_CACHE = "trene-fonts";
 const SHELL = ["./index.html", "./manifest.webmanifest", "./icon.svg", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", (ev) => { ev.waitUntil(caches.open(APP_CACHE).then((c) => c.addAll(SHELL))); });
